@@ -42,15 +42,16 @@ Kolkata, West Bengal
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>Lexis AI</h3>
-<p>A web platform for real-time translation and multi-language chat.</p>
+<h3>FraudShield-pro-Engine</h3>
+<p>Real-time hybrid fraud detection engine that bank servers can plug into to stop scams, account takeovers, and fraud rings—complete with a live Customer Sandbox and Analyst SOC Portal.</p>
 <p><code>HTML</code></p>
-<p><a href="https://github.com/abhijeettewary/Lexis-AI">View code</a></p>
+<p><a href="https://github.com/abhijeettewary/FraudShield-pro-Engine">View code</a></p>
+  <p><a href="https://fraudshield-pro-engine.onrender.com">Website Link</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>Smart Street-Light Controller</h3>
-<p>A controller project for smarter street lighting.</p>
-<p><a href="https://github.com/abhijeettewary/DE_Project">View code</a></p>
+<h3>NAZARA</h3>
+<p>movie and live-event ticket booking platform that lets you preview your exact 3D eye-level seat view, check sightlines, and hear seat-by-seat spatial sound before you pay.</p>
+<p><a href="https://github.com/abhijeettewary/NAZARA">View code</a></p>
 </td>
 </tr>
 </table>
